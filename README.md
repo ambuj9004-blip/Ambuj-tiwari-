@@ -14,4 +14,4 @@
 
 ## Learning & Tools
 - TryHackMe & hands-on labs
-- Burp Suite (Beginner level
+- Burp Suite (Beginner level)
